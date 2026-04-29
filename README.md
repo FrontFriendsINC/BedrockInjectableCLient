@@ -70,7 +70,7 @@ See [SETUP.md](SETUP.md) for detailed build instructions.
 
 Quick build (command line):
 ```bash
-cd c:\Users\b2551\Downloads\Cheat-minecraftMod
+cd c:\Users\{User}\Downloads\Cheat-minecraftMod
 cmake -B build -G "Visual Studio 16 2019" -A x64
 cmake --build build --config Release
 ```
